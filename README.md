@@ -8,6 +8,7 @@ It reads a video, detects 33 human body landmarks per frame, overlays them on th
 
 ## What You Will Learn
 By exploring this project, you will learn how to:
+- Download and use YouTube videos as input for pose estimation.
 - Read and process video frames with `imageio` and `OpenCV`.
 - Extract human body landmarks (33 joints) with MediaPipe Pose.
 - Visualize pose skeletons on top of video frames.
